@@ -282,7 +282,7 @@
     tinyglobby "^0.2.15"
     ts-api-utils "^2.5.0"
 
-"@typescript-eslint/utils@8.59.4", "@typescript-eslint/utils@^8.0.0":
+"@typescript-eslint/utils@8.59.4":
   version "8.59.4"
   resolved "http://yarnproxy.gio.lan:4873/@typescript-eslint/utils/-/utils-8.59.4.tgz"
   integrity sha512-cYXeNAUsG4lJo5dbc1FcKm+JwIWrj1/UpTORsC6tGMjEZ81DYcvIr9/ueikhMa/Y/gDQYGp+YX9/xQrXje5BJw==
@@ -608,13 +608,6 @@ eslint-plugin-es-x@^7.8.0:
     "@eslint-community/eslint-utils" "^4.1.2"
     "@eslint-community/regexpp" "^4.11.0"
     eslint-compat-utils "^0.5.1"
-
-eslint-plugin-jest@^29.0.1:
-  version "29.15.2"
-  resolved "http://yarnproxy.gio.lan:4873/eslint-plugin-jest/-/eslint-plugin-jest-29.15.2.tgz"
-  integrity sha512-kEN4r9RZl1xcsb4arGq89LrcVdOUFII/JSCwtTPJyv16mDwmPrcuEQwpxqZHeINvcsd7oK5O/rhdGlxFRaZwvQ==
-  dependencies:
-    "@typescript-eslint/utils" "^8.0.0"
 
 eslint-plugin-n@^18.0.1:
   version "18.0.1"
